@@ -7,7 +7,7 @@ const STEPS = [
     num: "01",
     title: "Activamos tu cuenta 100% remoto",
     description:
-      "Sin traslados ni instalaciones físicas. Damos de alta tus sucursales, naves o bloques reales, cargamos tus históricos en Excel si los tienes y entregamos los accesos de tu equipo.",
+      "Sin traslados ni instalaciones físicas. Damos de alta tus sucursales, naves o bloques reales y entregamos los accesos y guías rápidas para tu equipo.",
   },
   {
     num: "02",
@@ -33,8 +33,8 @@ const FAQS = [
     a: "Está pensada precisamente para evitar eso. Cada operador entra con su usuario y ve únicamente su módulo (por ejemplo, solo Riego o solo Empaque) con botones claros, sumadores automáticos y guías rápidas dentro de cada campo.",
   },
   {
-    q: "¿Puedo cargar mis historiales de temporadas anteriores que tengo en Excel?",
-    a: "Sí. AgroPulse incluye un importador de Excel para históricos de cosecha, empaque, riego y clima, de modo que desde la primera semana puedes comparar tu ciclo actual contra tus resultados de años pasados.",
+    q: "¿Qué reportes puedo descargar desde la plataforma?",
+    a: "En cualquier momento puedes descargar tus reportes mensuales de producción por calibre y coeficiente, así como los paquetes de auditoría SENASICA / SRRC, bodegas y envases listos en Excel y PDF.",
   },
   {
     q: "¿Qué pasa si manejo varias sucursales o ranchos distintos?",

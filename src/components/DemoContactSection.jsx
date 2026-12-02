@@ -79,7 +79,7 @@ export default function DemoContactSection() {
             <ul className="space-y-2.5 text-[13.5px] text-[#DCE6E0]">
               {[
                 "Alta remota de empresa, sucursales, naves y usuarios",
-                "Importación inicial de tus históricos en Excel (opcional)",
+                "Configuración de responsables por formato de inocuidad SRRC",
                 "Actualizaciones continuas, respaldos y soporte por WhatsApp",
               ].map((item) => (
                 <li key={item} className="flex items-start gap-2.5">
