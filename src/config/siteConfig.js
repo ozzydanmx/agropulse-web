@@ -20,7 +20,7 @@ export const siteConfig = {
     // Número de WhatsApp con código de país, sin signos ni espacios (ej. 526671234567)
     whatsappNumber: "526670000000",
     whatsappDefaultMessage:
-      "Hola, me gustaría agendar una demostración personalizada de AgroPulse para nuestra operación agrícola.",
+      "Hola, me interesa contratar AgroPulse para nuestra operación agrícola y conocer el proceso de activación.",
 
     // Contacto comercial visible
     email: "contacto@agropulse.mx",

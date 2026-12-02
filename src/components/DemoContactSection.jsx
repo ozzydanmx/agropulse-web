@@ -24,11 +24,11 @@ export default function DemoContactSection() {
 
   const construirMensaje = () => {
     const lineas = [
-      `Hola equipo AgroPulse, me gustaría agendar una demostración.`,
+      `Hola equipo AgroPulse, me interesa contratar el servicio para nuestra agrícola.`,
       `• Nombre: ${form.nombre || "Sin especificar"}`,
       `• Agrícola / Empresa: ${form.empresa || "Sin especificar"}`,
       `• Tamaño de operación: ${form.sucursales}`,
-      `• Principal interés: ${form.interes}`,
+      `• Módulos de interés: ${form.interes}`,
     ];
     if (form.comentarios.trim()) {
       lineas.push(`• Comentarios: ${form.comentarios.trim()}`);
@@ -43,36 +43,53 @@ export default function DemoContactSection() {
   };
 
   const handleEnviarCorreo = () => {
-    const asunto = `Solicitud de Demo AgroPulse — ${form.empresa || form.nombre || "Nueva agrícola"}`;
+    const asunto = `Contratación AgroPulse — ${form.empresa || form.nombre || "Nueva agrícola"}`;
     window.location.href = buildMailtoUrl(asunto, construirMensaje());
     setEnviado(true);
   };
 
   return (
-    <section id="demo" ref={ref} className="pb-20 sm:pb-28 px-4 sm:px-8">
+    <section id="contratar" ref={ref} className="pb-20 sm:pb-28 px-4 sm:px-8">
       <div
         className={`max-w-6xl mx-auto rounded-[36px] bg-forest-glow text-[#FAF9F6] p-7 sm:p-12 lg:p-16 shadow-[0_32px_80px_-28px_rgba(17,34,27,0.45)] reveal ${
           visible ? "is-visible" : ""
         }`}
       >
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          {/* Invitación humana y canales directos */}
+          {/* Información directa para contratar sin traslados */}
           <div className="lg:col-span-5 space-y-6">
             <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-emerald-200">
-              Demostración personalizada · Sin compromiso
+              Activación 100% remota · Lista en menos de 24 horas
             </span>
 
             <h2 className="text-3xl sm:text-[42px] font-extrabold tracking-[-0.025em] leading-[1.1]">
-              Platiquemos de{" "}
+              Activa AgroPulse en{" "}
               <span className="font-serif-editorial italic font-normal text-emerald-300">
-                tu operación.
+                tu agrícola.
               </span>
             </h2>
 
             <p className="text-[15px] leading-relaxed text-[#D5E0DA]">
-              En una llamada breve de 20 minutos te mostramos AgroPulse funcionando en vivo con escenarios
-              reales de cosecha, empaque, riego e inocuidad — y revisamos cómo adaptarla a tus sucursales.
+              Sin visitas ni instalaciones complicadas. Nos compartes los datos de tu empresa y sucursales,
+              habilitamos tu entorno privado en la nube y te entregamos accesos y guías rápidas para empezar
+              a capturar hoy mismo.
             </p>
+
+            {/* Qué incluye la contratación */}
+            <ul className="space-y-2.5 text-[13.5px] text-[#DCE6E0]">
+              {[
+                "Alta remota de empresa, sucursales, naves y usuarios",
+                "Importación inicial de tus históricos en Excel (opcional)",
+                "Actualizaciones continuas, respaldos y soporte por WhatsApp",
+              ].map((item) => (
+                <li key={item} className="flex items-start gap-2.5">
+                  <span className="mt-0.5 inline-flex items-center justify-center w-4.5 h-4.5 rounded-full bg-emerald-400/20 text-emerald-300 shrink-0">
+                    <IconCheck className="w-3 h-3" />
+                  </span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
 
             {/* Datos de contacto editables desde siteConfig.js */}
             <div className="space-y-3 pt-2 text-[14px] text-[#DCE6E0]">
@@ -85,7 +102,7 @@ export default function DemoContactSection() {
                 <span className="w-9 h-9 rounded-full bg-white/10 inline-flex items-center justify-center text-emerald-300 shrink-0">
                   <IconWhatsApp className="w-4 h-4" />
                 </span>
-                <span>WhatsApp directo: {siteConfig.links.phoneDisplay}</span>
+                <span>WhatsApp contratación: {siteConfig.links.phoneDisplay}</span>
               </a>
 
               <a
@@ -121,7 +138,7 @@ export default function DemoContactSection() {
             </div>
           </div>
 
-          {/* Formulario interactivo limpio */}
+          {/* Formulario directo de contratación */}
           <div className="lg:col-span-7">
             <form
               onSubmit={handleSubmitWhatsApp}
@@ -129,10 +146,11 @@ export default function DemoContactSection() {
             >
               <div>
                 <h3 className="text-xl font-extrabold tracking-tight text-[#11221B]">
-                  Agenda tu demo gratuita
+                  Solicitar contratación del servicio
                 </h3>
                 <p className="text-[13.5px] text-[#52635B] mt-1">
-                  Cuéntanos un poco sobre tu agrícola y abrimos conversación directa al instante.
+                  Envíanos los datos básicos de tu agrícola para cotizar tu plan y activar tu cuenta de
+                  forma remota.
                 </p>
               </div>
 
@@ -218,7 +236,7 @@ export default function DemoContactSection() {
                   className="flex-1 inline-flex items-center justify-center gap-2 h-12 px-5 rounded-full bg-[#0D7A52] hover:bg-[#0A6443] text-white text-sm font-bold shadow-sm transition-all cursor-pointer active:scale-[0.99]"
                 >
                   <IconWhatsApp className="w-4.5 h-4.5" />
-                  Solicitar demo por WhatsApp
+                  Contratar por WhatsApp
                 </button>
                 <button
                   type="button"

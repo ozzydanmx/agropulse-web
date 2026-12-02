@@ -5,9 +5,9 @@ import { IconChevronDown, IconSmartphone } from "./Icons";
 const STEPS = [
   {
     num: "01",
-    title: "Configuramos tu agrícola a la medida",
+    title: "Activamos tu cuenta 100% remoto",
     description:
-      "Damos de alta tus sucursales, naves, mallas o bloques reales, importamos tus ciclos históricos de Excel si ya los tienes y creamos las cuentas de tu equipo.",
+      "Sin traslados ni instalaciones físicas. Damos de alta tus sucursales, naves o bloques reales, cargamos tus históricos en Excel si los tienes y entregamos los accesos de tu equipo.",
   },
   {
     num: "02",
@@ -46,7 +46,7 @@ const FAQS = [
   },
   {
     q: "¿En cuánto tiempo podemos arrancar en nuestra agrícola?",
-    a: "En una sola sesión de acompañamiento dejamos listas tus sucursales, bloques y usuarios para que tu equipo comience a capturar ese mismo día.",
+    a: "La activación es 100% remota y en menos de 24 horas dejamos listas tus sucursales, bloques, accesos y guías rápidas para que tu equipo comience a capturar de inmediato.",
   },
 ];
 

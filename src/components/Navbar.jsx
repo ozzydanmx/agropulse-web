@@ -76,10 +76,10 @@ export default function Navbar() {
             <IconExternal className="w-3.5 h-3.5 opacity-60" />
           </a>
           <a
-            href="#demo"
+            href="#contratar"
             className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#11221B] hover:bg-[#0D7A52] text-[#FAF9F6] text-[13px] font-semibold shadow-sm transition-all duration-300 active:scale-[0.98]"
           >
-            Agendar demo
+            Contratar
             <IconArrowRight className="w-3.5 h-3.5" />
           </a>
         </div>
@@ -121,11 +121,11 @@ export default function Navbar() {
               <IconExternal className="w-4 h-4 opacity-65" />
             </a>
             <a
-              href="#demo"
+              href="#contratar"
               onClick={() => setMenuOpen(false)}
               className="w-full inline-flex items-center justify-center gap-2 py-3 rounded-2xl bg-[#0D7A52] text-white text-sm font-bold shadow-sm"
             >
-              Agendar demostración
+              Contratar servicio
               <IconArrowRight className="w-4 h-4" />
             </a>
           </div>

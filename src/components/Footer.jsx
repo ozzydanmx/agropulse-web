@@ -6,7 +6,7 @@ const LEGAL_CONTENT = {
   privacidad: {
     titulo: "Aviso de Privacidad",
     parrafos: [
-      `${siteConfig.brand.name} recopila únicamente la información de contacto que proporcionas de forma voluntaria al solicitar una demostración o soporte técnico (nombre, empresa agrícola, correo y teléfono).`,
+      `${siteConfig.brand.name} recopila únicamente la información de contacto que proporcionas de forma voluntaria al solicitar contratación o soporte técnico (nombre, empresa agrícola, correo y teléfono).`,
       "Tus datos comerciales y productivos nunca se venden ni se comparten con terceros. Dentro de la aplicación, la información de cada agrícola se resguarda bajo aislamiento estricto multi-empresa y acceso controlado por usuario.",
       `Para solicitar actualización o eliminación de tus datos de contacto, escríbenos en cualquier momento a ${siteConfig.links.email}.`,
     ],
@@ -58,8 +58,8 @@ export default function Footer() {
               <a href="#inocuidad" className="hover:text-[#0D7A52] transition-colors">
                 Inocuidad SRRC
               </a>
-              <a href="#demo" className="hover:text-[#0D7A52] transition-colors">
-                Agendar demo
+              <a href="#contratar" className="hover:text-[#0D7A52] transition-colors">
+                Contratar
               </a>
               <a
                 href={siteConfig.links.appUrl}

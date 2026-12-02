@@ -49,10 +49,10 @@ export default function HeroSection() {
             {/* Acciones principales */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
               <a
-                href="#demo"
+                href="#contratar"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-[#0D7A52] hover:bg-[#0A6443] text-white text-[14.5px] font-bold shadow-[0_12px_28px_-10px_rgba(13,122,82,0.55)] transition-all duration-300 active:scale-[0.98]"
               >
-                Agendar una demo personalizada
+                Contratar AgroPulse
                 <IconArrowRight className="w-4 h-4" />
               </a>
               <a
