@@ -174,7 +174,7 @@ export default function DemoContactSection() {
                     required
                     value={form.empresa}
                     onChange={(e) => setForm((p) => ({ ...p, empresa: e.target.value }))}
-                    placeholder="Ej. Agrícola del Valle"
+                    placeholder="Ej. Mi Agrícola"
                     className="w-full h-11 px-3.5 rounded-xl bg-[#FAF9F6] border border-[#11221B]/14 text-sm text-[#11221B] placeholder:text-[#8A9991] focus:outline-none focus:border-[#0D7A52] focus:ring-2 focus:ring-emerald-500/20"
                   />
                 </label>
