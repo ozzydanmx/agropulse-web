@@ -23,7 +23,7 @@ export const siteConfig = {
       "Hola, me interesa contratar AgroPulse para nuestra operación agrícola y conocer el proceso de activación.",
 
     // Contacto comercial visible
-    email: "ozzydanmx@gmail.com",
+    email: "contacto@agropulseapp.com",
     phoneDisplay: "+52 (667) 303 1086",
     location: "Culiacán, Sinaloa · Atención a todo México y Latinoamérica",
   },
