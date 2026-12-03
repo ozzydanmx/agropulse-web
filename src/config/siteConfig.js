@@ -14,8 +14,8 @@ export const siteConfig = {
   },
 
   links: {
-    // URL productiva actual de AgroPulse (cámbiala a https://app.tudominio.mx cuando conectes dominio propio)
-    appUrl: "https://agropulse-frontend-50f8.onrender.com",
+    // URL productiva de AgroPulse con dominio propio
+    appUrl: "https://app.agropulseapp.com",
 
     // Número de WhatsApp con código de país, sin signos ni espacios (ej. 526671234567)
     whatsappNumber: "526670000000",
