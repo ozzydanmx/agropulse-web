@@ -18,13 +18,13 @@ export const siteConfig = {
     appUrl: "https://app.agropulseapp.com",
 
     // Número de WhatsApp con código de país, sin signos ni espacios (ej. 526671234567)
-    whatsappNumber: "526670000000",
+    whatsappNumber: "526673031086",
     whatsappDefaultMessage:
       "Hola, me interesa contratar AgroPulse para nuestra operación agrícola y conocer el proceso de activación.",
 
     // Contacto comercial visible
-    email: "contacto@agropulse.mx",
-    phoneDisplay: "+52 (667) 000 0000",
+    email: "ozzydanmx@gmail.com",
+    phoneDisplay: "+52 (667) 303 1086",
     location: "Culiacán, Sinaloa · Atención a todo México y Latinoamérica",
   },
 
