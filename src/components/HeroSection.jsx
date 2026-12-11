@@ -2,9 +2,9 @@ import { siteConfig } from "../config/siteConfig";
 import { IconArrowRight, IconCheck, IconExternal } from "./Icons";
 
 const HIGHLIGHTS = [
-  "Funciona en cualquier celular",
-  "Multi-sucursal en tiempo real",
-  "Listo para auditoría SENASICA / SRRC",
+  "Modo Offline real (captura sin señal)",
+  "31 formatos oficiales SENASICA / SRRC",
+  "Mock Recall en < 1 segundo",
 ];
 
 export default function HeroSection() {
@@ -42,8 +42,8 @@ export default function HeroSection() {
             <p className="text-[16px] sm:text-[17.5px] leading-relaxed text-[#52635B] max-w-xl">
               Deja atrás libretas perdidas, fotos en grupos de WhatsApp y hojas de Excel que nadie alcanza a
               cerrar. Con <strong className="font-semibold text-[#11221B]">AgroPulse</strong> tu personal
-              captura riego, clima, cosecha, empaque, bodegas e inocuidad en menos de dos minutos desde el
-              celular, y tú ves toda tu operación al instante.
+              captura riego, clima, cosecha, empaque, bodegas e inocuidad desde el celular —incluso sin señal—,
+              y tú ves toda tu operación, pronóstico de 7 días y auditorías al instante.
             </p>
 
             {/* Acciones principales */}
@@ -135,10 +135,10 @@ export default function HeroSection() {
         {/* Franja de indicadores reales y sobrios */}
         <div className="mt-14 sm:mt-20 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 pt-8 border-t border-[#11221B]/10">
           {[
-            { value: "4 pilares", label: "Riego, Clima, Cosecha y Empaque unidos en un mismo ciclo" },
-            { value: "19+ formatos", label: "Checklists oficiales SENASICA / SRRC y POE 12.4 digitales" },
-            { value: "< 2 min", label: "Tiempo promedio de captura diaria en campo desde el celular" },
-            { value: "Excel y PDF", label: "Reportes de producción por calibre, coeficiente y auditoría listos" },
+            { value: "31 formatos", label: "Checklists oficiales SENASICA / SRRC v3.1, NOM vigentes y POE 12.4" },
+            { value: "< 1 segundo", label: "Simulacro de Retiro (Mock Recall) con balance de masa listo para auditar" },
+            { value: "Modo Offline", label: "Captura sin señal en invernaderos y campo con sincronización automática" },
+            { value: "7 días + GPS", label: "Pronóstico climático por rancho con alertas de helada, lluvia, calor y viento" },
           ].map((stat) => (
             <div key={stat.value} className="space-y-1">
               <p className="text-2xl sm:text-[26px] font-extrabold tracking-tight text-[#11221B]">

@@ -58,8 +58,8 @@ export default function DemoContactSection() {
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           {/* Información directa para contratar sin traslados */}
           <div className="lg:col-span-5 space-y-6">
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-emerald-200">
-              Activación 100% remota · Lista en menos de 24 horas
+            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-400/15 border border-emerald-300/30 text-xs font-semibold text-emerald-200">
+              Cupos Clientes Fundadores · Activación remota en 24 h
             </span>
 
             <h2 className="text-3xl sm:text-[42px] font-extrabold tracking-[-0.025em] leading-[1.1]">
@@ -70,17 +70,16 @@ export default function DemoContactSection() {
             </h2>
 
             <p className="text-[15px] leading-relaxed text-[#D5E0DA]">
-              Sin visitas ni instalaciones complicadas. Nos compartes los datos de tu empresa y sucursales,
-              habilitamos tu entorno privado en la nube y te entregamos accesos y guías rápidas para empezar
-              a capturar hoy mismo.
+              Sin visitas ni instalaciones complicadas. Habilitamos tu entorno privado en la nube con precio
+              preferencial de Cliente Fundador, prueba guiada en 1 nave real y Manual Oficial de Uso incluido.
             </p>
 
             {/* Qué incluye la contratación */}
             <ul className="space-y-2.5 text-[13.5px] text-[#DCE6E0]">
               {[
-                "Alta remota de empresa, sucursales, naves y usuarios",
-                "Configuración de responsables por formato de inocuidad SRRC",
-                "Actualizaciones continuas, respaldos y soporte por WhatsApp",
+                "Alta remota de empresa, sucursales, naves, pronóstico GPS y usuarios",
+                "31 formatos oficiales SRRC, Mock Recall en 1 clic y Modo Offline incluidos",
+                "Manual Oficial de Uso v2.8, actualizaciones continuas y soporte por WhatsApp",
               ].map((item) => (
                 <li key={item} className="flex items-start gap-2.5">
                   <span className="mt-0.5 inline-flex items-center justify-center w-4.5 h-4.5 rounded-full bg-emerald-400/20 text-emerald-300 shrink-0">

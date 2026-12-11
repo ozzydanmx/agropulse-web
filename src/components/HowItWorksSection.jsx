@@ -7,46 +7,50 @@ const STEPS = [
     num: "01",
     title: "Activamos tu cuenta 100% remoto",
     description:
-      "Sin traslados ni instalaciones físicas. Damos de alta tus sucursales, naves o bloques reales y entregamos los accesos y guías rápidas para tu equipo.",
+      "Sin traslados ni instalaciones físicas. Damos de alta tus sucursales, naves o bloques reales, fijamos el pronóstico GPS y entregamos accesos más el Manual Oficial de Uso.",
   },
   {
     num: "02",
-    title: "Tu personal captura desde su celular",
+    title: "Tu personal captura incluso sin señal",
     description:
-      "Sin descargas pesadas ni cursos eternos. Cada operador entra desde el navegador de su teléfono (Android o iPhone) y llena solo los datos de su área en menos de 2 minutos.",
+      "Sin descargas pesadas ni cursos eternos. Cada operador entra desde su teléfono (Android o iPhone), captura en menos de 2 minutos con botón de ayuda (?) y Modo Offline automático.",
   },
   {
     num: "03",
-    title: "Ves el pulso completo y descargas reportes",
+    title: "Ves el pulso completo y auditas en 1 clic",
     description:
-      "Consultas cosecha, empaque, calibres, coeficiente, riego, bodegas y cobertura de inocuidad en tiempo real — con reportes Excel y PDF listos para dirección o auditoría.",
+      "Consultas cosecha, empaque, calibres, coeficiente, riego, clima 7 días y 31 formatos SRRC en tiempo real — con Mock Recall en < 1 segundo y reportes Excel/PDF listos.",
   },
 ];
 
 const FAQS = [
   {
+    q: "¿Funciona si en los invernaderos o lotes no hay señal celular?",
+    a: "Sí. AgroPulse cuenta con Modo Offline real: tus operadores pueden abrir la app y capturar riego, clima, cosecha, empaque, recetas y formatos R-* sin señal. Los registros se guardan en el dispositivo y se sincronizan automáticamente al recuperar Wi-Fi o datos.",
+  },
+  {
+    q: "¿Cómo ayuda AgroPulse si nos cae una auditoría o Simulacro de Retiro (Mock Recall)?",
+    a: "Incluye los 31 formatos oficiales SENASICA / SRRC v3.1 (NOM-127, NOM-003, NOM-251 y POE 12.4) con responsables y Visto Bueno, además de un botón de Simulacro de Retiro (Mock Recall) que genera trazabilidad completa y Balance de Masa en menos de 1 segundo (cumpliendo la meta de < 2 horas de SRRC, GlobalG.A.P. y PrimusGFS).",
+  },
+  {
     q: "¿Necesitamos comprar sensores o equipo especial para empezar?",
-    a: "No. AgroPulse funciona desde el primer día con los teléfonos celulares que tu equipo ya utiliza en campo y empaque. Más adelante puedes complementar con sensores si lo deseas, pero no es requisito para tener orden total.",
+    a: "No. AgroPulse funciona desde el primer día con los teléfonos celulares que tu equipo ya utiliza en campo y empaque, e incluye pronóstico climático 7 días con alertas de helada y lluvia por coordenadas GPS sin costo extra.",
   },
   {
     q: "¿Es difícil para los encargados de campo aprender a usarla?",
-    a: "Está pensada precisamente para evitar eso. Cada operador entra con su usuario y ve únicamente su módulo (por ejemplo, solo Riego o solo Empaque) con botones claros, sumadores automáticos y guías rápidas dentro de cada campo.",
+    a: "Está pensada precisamente para evitar eso. Cada operador entra con su usuario y ve únicamente su módulo con botones grandes, sumadores automáticos, Manual Oficial de Uso incluido y un botón de ayuda (?) en cada campo y función.",
   },
   {
     q: "¿Qué reportes puedo descargar desde la plataforma?",
-    a: "En cualquier momento puedes descargar tus reportes mensuales de producción por calibre y coeficiente, así como los paquetes de auditoría SENASICA / SRRC, bodegas y envases listos en Excel y PDF.",
+    a: "Cuenta con 8 paquetes oficiales en Excel y PDF con firmas: Producción por calibre y coeficiente, Agronomía y fertilizantes (kg/L), Control y Auditoría, Ejecutivo, Auditoría SRRC (31 formatos), Simulacro de Retiro (Mock Recall), Bodegas/Kardex y Envases/Viviendas, más el Excel de Cierre de Temporada de 5 hojas.",
   },
   {
-    q: "¿Qué pasa si manejo varias sucursales o ranchos distintos?",
-    a: "Tu Coordinador General tiene vista completa de todas las sucursales de la empresa, mientras que cada operador queda aislado a su propia sucursal para evitar errores de captura cruzados.",
-  },
-  {
-    q: "¿Mis datos están seguros y separados de otras empresas?",
-    a: "Totalmente. Cada agrícola opera en un entorno aislado multi-empresa con control de accesos por rol, registro auditable de cambios y respaldo en la nube.",
+    q: "¿Qué pasa si manejo varias sucursales o cierro una temporada?",
+    a: "Tu Coordinador General supervisa todas las sucursales desde un solo panel, puede cerrar temporadas (archivándolas en Históricos con bloqueo operativo automático) y abrir el nuevo ciclo en 1 clic sin perder un solo registro.",
   },
   {
     q: "¿En cuánto tiempo podemos arrancar en nuestra agrícola?",
-    a: "La activación es 100% remota y en menos de 24 horas dejamos listas tus sucursales, bloques, accesos y guías rápidas para que tu equipo comience a capturar de inmediato.",
+    a: "La activación es 100% remota y en menos de 24 horas dejamos listas tus sucursales, naves, accesos y Manual de Uso para que tu equipo comience a capturar de inmediato.",
   },
 ];
 

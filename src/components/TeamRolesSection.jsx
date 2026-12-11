@@ -10,9 +10,9 @@ const ROLES = [
     summary:
       "Supervisa todas tus sucursales, naves y equipos desde un solo panel, sin depender de que alguien te mande reportes al final de la semana.",
     benefits: [
-      "Acceso completo a todas las sucursales, ciclos, reportes y usuarios operativos.",
-      "Asigna qué reportes de inocuidad le corresponden a cada persona.",
-      "Detecta atrasos, mermas y alertas de bodega antes de que cuesten dinero.",
+      "Pronóstico climático 7 días por GPS, Proyección Híbrida y Diagnóstico comparado contra históricos.",
+      "Clona recetas en 1 clic, programa rotaciones intercaladas A↔B y controla cierre/apertura de temporadas.",
+      "Asigna los 31 formatos SRRC por responsable y descarga 8 reportes oficiales + Mock Recall en 1 clic.",
     ],
   },
   {
@@ -22,9 +22,9 @@ const ROLES = [
     summary:
       "Una pantalla limpia y directa para registrar pulsos, CE, pH, drenaje y clima del día sin distracciones ni menús complejos.",
     benefits: [
-      "Solo ve su sucursal y sus bloques reales asignados (cero confusiones).",
-      "Múltiples eventos por día con validación de horarios sin empalmes.",
-      "Totales del día visibles al instante y acceso rápido a sus formatos R-*.",
+      "Recibe recetas programadas por nave, ve semáforo vivo de drenaje/ΔCE y consumo de fertilizante en kg/L.",
+      "Funciona en Modo Offline en campo y cada campo incluye botón de ayuda (?) en lenguaje claro.",
+      "Múltiples eventos de riego y clima por día con acceso rápido a sus formatos R-*.",
     ],
   },
   {
@@ -34,9 +34,9 @@ const ROLES = [
     summary:
       "Botones grandes, sumador automático de cajas por calibre y registro de inicio/fin diseñado para manos ocupadas en campo y empaque.",
     benefits: [
-      "Captura por viajes de corte y turnos de empaque con hora exacta automática.",
-      "Sumador en vivo de 1ª, 2ª calidad y calibres JB, XL, L, M, S.",
-      "Respaldo en tiempo real si el operador cambia de turno o pierde señal momentánea.",
+      "Captura por viajes de corte con autocierre de horarios y formato oficial R-13.1 (BPCo Cosecha).",
+      "Sumador en vivo de 1ª, 2ª calidad y calibres JB, XL, L, M, S (sin exponer coeficiente confidencial).",
+      "Modo Offline real con sincronización automática al recuperar señal o Wi-Fi.",
     ],
   },
   {
@@ -46,9 +46,9 @@ const ROLES = [
     summary:
       "Olvídate de perseguir firmas en papel antes de una auditoría. Controla inventarios por caducidad, envases vacíos y checklists con responsable visible.",
     benefits: [
-      "Bandeja de Visto Bueno (VoBo) y seguimiento de acciones correctivas abiertas.",
-      "Alertas automáticas de caducidad PEPS en agroquímicos y fertilizantes.",
-      "Control de envases vacíos POE 12.4 y viviendas con trazabilidad completa.",
+      "Matriz de 31 formatos SRRC con Visto Bueno (VoBo), acciones correctivas y Mock Recall en < 1 segundo.",
+      "Alertas automáticas de caducidad PEPS e importación masiva Excel por categoría de bodega.",
+      "Control de envases vacíos POE 12.4 (Amocali) y viviendas con trazabilidad completa.",
     ],
   },
 ];

@@ -3,28 +3,28 @@ import { IconCheck, IconShieldCheck } from "./Icons";
 
 const PILLARS = [
   {
-    title: "Cobertura con responsables visibles",
+    title: "31 formatos oficiales SENASICA / SRRC v3.1",
     description:
-      "Cada formato R-* muestra quién tiene asignado llenarlo y cuántos días lleva al día o atrasado, para dar seguimiento puntual sin perseguir a todo el equipo.",
+      "Agua (NOM-127), plaguicidas (NOM-003), cosecha BPCo R-13.1, planta de riego, empaque, cuartos fríos, bodegas, viviendas, acciones correctivas R-6.1 y envases POE 12.4 desde el celular.",
+    badge: "Normativa 2026",
+  },
+  {
+    title: "Simulacro de Retiro (Mock Recall) en 1 clic",
+    description:
+      "Genera en menos de 1 segundo el expediente completo (meta internacional < 2 h): balance de masa, lotes de cosecha y empaque, riegos/insumos de -7 días y formatos R-* en Excel y PDF.",
+    badge: "SRRC · GlobalG.A.P. · PrimusGFS",
+  },
+  {
+    title: "Cobertura con responsables y Visto Bueno",
+    description:
+      "Cada formato R-* muestra qué operador lo tiene asignado, si está al día o atrasado, y permite al auditor firmar Visto Bueno (VoBo) digital y cerrar acciones correctivas.",
     badge: "Seguimiento vivo",
   },
   {
-    title: "19+ formatos oficiales SENASICA / SRRC",
+    title: "Bodegas PEPS, caducidad y Excel de Cierre",
     description:
-      "Planta de riego, empaque, bodega, viviendas, acciones correctivas R-6.1 y triple lavado de envases POE 12.4 listos para llenar desde el celular.",
-    badge: "Cero papel",
-  },
-  {
-    title: "Bodegas con alertas PEPS y caducidad",
-    description:
-      "Controla entradas, salidas, stock mínimo y productos próximos a vencer en agroquímicos, fertilizantes, empaque y EPP con kardex auditable.",
-    badge: "Control de inventario",
-  },
-  {
-    title: "Paquetes de auditoría en 1 clic",
-    description:
-      "Descarga reportes consolidados en Excel y PDF con firmas, Visto Bueno (VoBo) del auditor, responsables y bitácoras completas por rango de fechas.",
-    badge: "Listo para auditar",
+      "Controla agroquímicos, fertilizantes (kg/L), empaque y EPP con alertas de caducidad, importación Excel y expediente completo de cierre de temporada en 5 hojas.",
+    badge: "Control total",
   },
 ];
 
@@ -51,8 +51,8 @@ export default function InocuidadSection() {
 
             <p className="text-[15.5px] leading-relaxed text-[#52635B]">
               AgroPulse une la operación productiva con la trazabilidad de inocuidad. Lo que tu equipo llena
-              cada mañana ya queda ordenado, validado con Visto Bueno y listo para cualquier revisión
-              SENASICA, PrimusGFS o de clientes de exportación.
+              cada mañana ya queda ordenado, validado con Visto Bueno y listo para cualquier auditoría
+              SENASICA (SRRC), GlobalG.A.P., PrimusGFS o de clientes de exportación.
             </p>
 
             <div className="pt-2 space-y-2.5 text-[14px] text-[#2C3A33]">
