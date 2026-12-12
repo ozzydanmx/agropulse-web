@@ -16,7 +16,9 @@ const MODULES = [
       "Control formal de Temporadas: cierra ciclos con bloqueo operativo y descarga su Excel de cierre (5 hojas).",
     ],
     image: "/images/app/analisis.png",
-    caption: "Tablero principal de Análisis y Pronóstico en AgroPulse",
+    imageWidth: 538,
+    imageHeight: 950,
+    caption: "Tablero principal de Análisis y Pronóstico climático 7 días en AgroPulse",
     Icon: IconChart,
   },
   {
@@ -32,7 +34,9 @@ const MODULES = [
       "Microclima multi-horario con VPD, radiación y Grados-Día acumulados (GDD).",
     ],
     image: "/images/app/riego.png",
-    caption: "Captura móvil de Riego, Recetas y Fertirriego",
+    imageWidth: 632,
+    imageHeight: 871,
+    caption: "Captura móvil de control de riego, recetas y fertirriego en invernaderos",
     Icon: IconDroplet,
   },
   {
@@ -48,7 +52,9 @@ const MODULES = [
       "Modo Offline real: si baja la señal en campo o empaque, se guarda en el teléfono y se sube solo.",
     ],
     image: "/images/app/empaque.png",
-    caption: "Captura de Empaque por calidad y calibres",
+    imageWidth: 632,
+    imageHeight: 871,
+    caption: "Pantalla móvil de captura de cosecha y empaque agrícola por calidad y calibres",
     Icon: IconPackage,
   },
   {
@@ -64,7 +70,9 @@ const MODULES = [
       "8 paquetes de reportes en Excel con fórmulas vivas y PDF imprimible con 3 líneas de firma.",
     ],
     image: "/images/app/inocuidad.png",
-    caption: "Tablero de Seguimiento de Inocuidad SRRC y Reportes",
+    imageWidth: 538,
+    imageHeight: 950,
+    caption: "Tablero de seguimiento de inocuidad agrícola SENASICA SRRC y Mock Recall",
     Icon: IconFileSpreadsheet,
   },
 ];
@@ -169,6 +177,10 @@ export default function InteractiveShowcase() {
                       key={active.id}
                       src={active.image}
                       alt={active.caption}
+                      width={active.imageWidth}
+                      height={active.imageHeight}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-auto block transition-opacity duration-300"
                     />
                   </div>

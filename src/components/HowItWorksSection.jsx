@@ -128,19 +128,21 @@ export default function HowItWorksSection() {
               const isOpen = openIdx === idx;
               return (
                 <div key={item.q} className="px-6 sm:px-8">
-                  <button
-                    type="button"
-                    onClick={() => setOpenIdx(isOpen ? -1 : idx)}
-                    aria-expanded={isOpen}
-                    className="w-full py-5 text-left flex items-center justify-between gap-4 cursor-pointer"
-                  >
-                    <span className="text-[15.5px] font-bold text-[#11221B]">{item.q}</span>
-                    <IconChevronDown
-                      className={`w-4.5 h-4.5 text-[#52635B] shrink-0 transition-transform duration-300 ${
-                        isOpen ? "rotate-180 text-[#0D7A52]" : ""
-                      }`}
-                    />
-                  </button>
+                  <h3 className="m-0">
+                    <button
+                      type="button"
+                      onClick={() => setOpenIdx(isOpen ? -1 : idx)}
+                      aria-expanded={isOpen}
+                      className="w-full py-5 text-left flex items-center justify-between gap-4 cursor-pointer"
+                    >
+                      <span className="text-[15.5px] font-bold text-[#11221B]">{item.q}</span>
+                      <IconChevronDown
+                        className={`w-4.5 h-4.5 text-[#52635B] shrink-0 transition-transform duration-300 ${
+                          isOpen ? "rotate-180 text-[#0D7A52]" : ""
+                        }`}
+                      />
+                    </button>
+                  </h3>
                   <div
                     className={`grid transition-all duration-300 ease-out ${
                       isOpen ? "grid-rows-[1fr] pb-5 opacity-100" : "grid-rows-[0fr] opacity-0"

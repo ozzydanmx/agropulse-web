@@ -27,7 +27,7 @@ export default function HeroSection() {
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 border border-[#11221B]/10 shadow-2xs">
               <span className="w-2 h-2 rounded-full bg-[#0D7A52]" />
               <span className="text-xs font-semibold text-[#2C3A33]">
-                Hecho para agricultura protegida y operación diaria
+                Software agrícola para invernaderos, riego y campo en México
               </span>
             </div>
 
@@ -79,11 +79,18 @@ export default function HeroSection() {
           {/* Columna visual: fotografía editorial cálida + tarjeta flotante discreta */}
           <div className="lg:col-span-6 relative">
             <div className="relative rounded-[32px] overflow-hidden shadow-[0_28px_70px_-24px_rgba(17,34,27,0.28)] ring-1 ring-[#11221B]/10 bg-[#E8E2D5]">
-              <img
-                src="/images/hero-campo.jpg"
-                alt="Coordinador agrícola revisando el avance de cosecha e invernadero en su celular con AgroPulse"
-                className="w-full h-[360px] sm:h-[460px] lg:h-[510px] object-cover object-center"
-              />
+              <picture>
+                <source srcSet="/images/hero-campo.webp" type="image/webp" />
+                <img
+                  src="/images/hero-campo.jpg"
+                  alt="Coordinador agrícola revisando control de riego, invernadero y cosecha en su celular con el software agrícola AgroPulse"
+                  width={1376}
+                  height={768}
+                  fetchPriority="high"
+                  decoding="async"
+                  className="w-full h-[360px] sm:h-[460px] lg:h-[510px] object-cover object-center"
+                />
+              </picture>
               {/* Gradiente inferior muy suave para legibilidad */}
               <div
                 aria-hidden="true"

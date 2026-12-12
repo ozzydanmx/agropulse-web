@@ -3,27 +3,51 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AgroPulse — Control Agrícola en Campo, Empaque, Modo Offline e Inocuidad SRRC</title>
+    <title>Software Agrícola AgroPulse | Invernaderos, Riego y SRRC</title>
     <meta
       name="description"
-      content="Plataforma móvil y web para agrícolas e invernaderos: controla riego, recetas intercaladas, pronóstico 7 días, cosecha, empaque por calibres, Modo Offline, 31 formatos oficiales SENASICA / SRRC y Mock Recall en 1 clic."
+      content="Software agrícola para invernaderos y campo en México. Controla riego, clima, cosecha, empaque, Modo Offline y 31 formatos SENASICA SRRC desde el celular."
     />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="theme-color" content="#FAF9F6" />
 
-    <!-- Open Graph / WhatsApp / LinkedIn preview -->
+    <!-- Dominio canónico y Open Graph / WhatsApp / LinkedIn -->
     <link rel="canonical" href="https://www.agropulseapp.com/" />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AgroPulse" />
     <meta property="og:url" content="https://www.agropulseapp.com/" />
-    <meta property="og:title" content="AgroPulse — El pulso real de tu agrícola (Modo Offline + 31 Formatos SRRC)" />
+    <meta property="og:title" content="Software Agrícola AgroPulse | Invernaderos, Riego y SRRC" />
     <meta
       property="og:description"
-      content="Captura diaria en campo incluso sin señal, pronóstico climático 7 días, proyección híbrida de cosecha, 31 formatos SENASICA / SRRC y Simulacro de Retiro (Mock Recall) en menos de 1 segundo."
+      content="Controla riego, clima 7 días, cosecha, empaque, Modo Offline y 31 formatos oficiales SENASICA / SRRC con Mock Recall en menos de 1 segundo."
     />
     <meta property="og:image" content="https://www.agropulseapp.com/images/hero-campo.jpg" />
+    <meta property="og:image:width" content="1376" />
+    <meta property="og:image:height" content="768" />
+    <meta
+      property="og:image:alt"
+      content="Coordinador agrícola revisando control de riego, invernadero y cosecha en su celular con AgroPulse"
+    />
     <meta property="og:locale" content="es_MX" />
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Software Agrícola AgroPulse | Invernaderos, Riego y SRRC" />
+    <meta
+      name="twitter:description"
+      content="Software agrícola para invernaderos y campo en México: riego, clima, cosecha, empaque, Modo Offline y 31 formatos SENASICA SRRC."
+    />
+    <meta name="twitter:image" content="https://www.agropulseapp.com/images/hero-campo.jpg" />
+    <meta
+      name="twitter:image:alt"
+      content="Coordinador agrícola usando AgroPulse en invernadero"
+    />
 
     <link rel="icon" type="image/png" href="/icon-192.png" />
     <link rel="apple-touch-icon" href="/icon-192.png" />
+
+    <!-- Precarga de imagen principal (LCP) -->
+    <link rel="preload" as="image" href="/images/hero-campo.webp" type="image/webp" fetchpriority="high" />
 
     <!-- Tipografía moderna y humanista: Plus Jakarta Sans + Instrument Serif -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -32,9 +56,150 @@
       href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Datos estructurados Schema.org (Organization + SoftwareApplication + FAQPage) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.agropulseapp.com/#organization",
+            "name": "AgroPulse",
+            "url": "https://www.agropulseapp.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.agropulseapp.com/icon-512.png",
+              "width": 512,
+              "height": 512
+            },
+            "email": "contacto@agropulseapp.com",
+            "telephone": "+52-667-200-4293",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Culiacán",
+              "addressRegion": "Sinaloa",
+              "addressCountry": "MX"
+            },
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "telephone": "+52-667-200-4293",
+                "email": "contacto@agropulseapp.com",
+                "contactType": "sales",
+                "availableLanguage": ["es-MX", "es"]
+              }
+            ]
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://www.agropulseapp.com/#software",
+            "name": "AgroPulse",
+            "url": "https://www.agropulseapp.com/",
+            "applicationCategory": "BusinessApplication",
+            "applicationSubCategory": "Software Agrícola y Gestión de Invernaderos",
+            "operatingSystem": "Web, Android, iOS (PWA Offline)",
+            "inLanguage": "es-MX",
+            "description": "Plataforma web y móvil para agrícolas e invernaderos en México: controla riego, recetas intercaladas, pronóstico climático 7 días por GPS, cosecha, empaque por calibres, bodegas PEPS, Modo Offline y 31 formatos oficiales SENASICA / SRRC con Mock Recall en menos de 1 segundo.",
+            "image": "https://www.agropulseapp.com/images/hero-campo.jpg",
+            "screenshot": [
+              "https://www.agropulseapp.com/images/app/analisis.png",
+              "https://www.agropulseapp.com/images/app/riego.png",
+              "https://www.agropulseapp.com/images/app/empaque.png",
+              "https://www.agropulseapp.com/images/app/inocuidad.png"
+            ],
+            "publisher": {
+              "@id": "https://www.agropulseapp.com/#organization"
+            },
+            "featureList": [
+              "Modo Offline real con sincronización automática sin señal en invernaderos y campo",
+              "Control de riego, CE, pH, porcentaje de drenaje, ΔCE y consumo de fertilizantes en kg/L",
+              "Clonación de recetas en 1 clic y rotación intercalada entre naves",
+              "Pronóstico climático 7 días por coordenadas GPS con alertas de helada, lluvia, calor y viento",
+              "Control de cosecha, empaque por calidades y calibres (JB, XL, L, M, S) y coeficiente diario",
+              "31 formatos oficiales SENASICA / SRRC v3.1 (NOM-127, NOM-003-STPS, NOM-251 y POE 12.4)",
+              "Simulacro de Retiro (Mock Recall) con Balance de Masa en menos de 1 segundo",
+              "Control de bodegas PEPS con alertas de caducidad y Excel de cierre de temporada"
+            ],
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "MXN",
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.agropulseapp.com/#contratar"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://www.agropulseapp.com/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Funciona si en los invernaderos o lotes no hay señal celular?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. AgroPulse cuenta con Modo Offline real: tus operadores pueden abrir la app y capturar riego, clima, cosecha, empaque, recetas y formatos R-* sin señal. Los registros se guardan en el dispositivo y se sincronizan automáticamente al recuperar Wi-Fi o datos."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo ayuda AgroPulse si nos cae una auditoría o Simulacro de Retiro (Mock Recall)?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Incluye los 31 formatos oficiales SENASICA / SRRC v3.1 (NOM-127, NOM-003, NOM-251 y POE 12.4) con responsables y Visto Bueno, además de un botón de Simulacro de Retiro (Mock Recall) que genera trazabilidad completa y Balance de Masa en menos de 1 segundo (cumpliendo la meta de menos de 2 horas de SRRC, GlobalG.A.P. y PrimusGFS)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Necesitamos comprar sensores o equipo especial para empezar?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. AgroPulse funciona desde el primer día con los teléfonos celulares que tu equipo ya utiliza en campo y empaque, e incluye pronóstico climático 7 días con alertas de helada y lluvia por coordenadas GPS sin costo extra."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Es difícil para los encargados de campo aprender a usarla?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Está pensada precisamente para evitar eso. Cada operador entra con su usuario y ve únicamente su módulo con botones grandes, sumadores automáticos, Manual Oficial de Uso incluido y un botón de ayuda (?) en cada campo y función."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué reportes puedo descargar desde la plataforma?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Cuenta con 8 paquetes oficiales en Excel y PDF con firmas: Producción por calibre y coeficiente, Agronomía y fertilizantes (kg/L), Control y Auditoría, Ejecutivo, Auditoría SRRC (31 formatos), Simulacro de Retiro (Mock Recall), Bodegas/Kardex y Envases/Viviendas, más el Excel de Cierre de Temporada de 5 hojas."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué pasa si manejo varias sucursales o cierro una temporada?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tu Coordinador General supervisa todas las sucursales desde un solo panel, puede cerrar temporadas (archivándolas en Históricos con bloqueo operativo automático) y abrir el nuevo ciclo en 1 clic sin perder un solo registro."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿En cuánto tiempo podemos arrancar en nuestra agrícola?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "La activación es 100% remota y en menos de 24 horas dejamos listas tus sucursales, naves, accesos y Manual de Uso para que tu equipo comience a capturar de inmediato."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body class="bg-[#FAF9F6] text-[#11221B] antialiased selection:bg-emerald-200/70 selection:text-[#11221B]">
-    <div id="root"></div>
+    <div id="root"><!--app-html--></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

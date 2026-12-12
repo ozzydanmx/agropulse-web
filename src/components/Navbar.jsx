@@ -38,7 +38,10 @@ export default function Navbar() {
         >
           <img
             src="/icon-192.png"
-            alt="Logo AgroPulse"
+            alt="Logo de AgroPulse, software de gestión agrícola"
+            width={36}
+            height={36}
+            decoding="async"
             className="w-9 h-9 rounded-xl shadow-xs ring-1 ring-[#11221B]/10 transition-transform duration-300 group-hover:scale-105"
           />
           <div className="leading-tight">

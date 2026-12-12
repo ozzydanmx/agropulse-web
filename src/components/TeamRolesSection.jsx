@@ -65,11 +65,18 @@ export default function TeamRolesSection() {
           {/* Fotografía editorial humana del equipo */}
           <div className={`lg:col-span-6 reveal ${visible ? "is-visible" : ""}`}>
             <div className="relative rounded-[30px] overflow-hidden shadow-[0_24px_60px_-24px_rgba(17,34,27,0.24)] ring-1 ring-[#11221B]/10">
-              <img
-                src="/images/equipo-empaque.jpg"
-                alt="Equipo de calidad y coordinación en empaque agrícola revisando tomate con AgroPulse"
-                className="w-full h-[340px] sm:h-[440px] object-cover"
-              />
+              <picture>
+                <source srcSet="/images/equipo-empaque.webp" type="image/webp" />
+                <img
+                  src="/images/equipo-empaque.jpg"
+                  alt="Equipo de calidad y coordinación en empaque agrícola revisando tomate y calibres con AgroPulse"
+                  width={1200}
+                  height={896}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-full h-[340px] sm:h-[440px] object-cover"
+                />
+              </picture>
             </div>
             <p className="mt-3.5 text-[13px] text-[#52635B] flex items-center gap-2">
               <IconUsers className="w-4 h-4 text-[#0D7A52] shrink-0" />

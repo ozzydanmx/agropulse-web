@@ -35,7 +35,11 @@ export default function Footer() {
               <div className="flex items-center gap-2.5">
                 <img
                   src="/icon-192.png"
-                  alt="Logo AgroPulse"
+                  alt="Logo de AgroPulse, software de gestión agrícola"
+                  width={32}
+                  height={32}
+                  loading="lazy"
+                  decoding="async"
                   className="w-8 h-8 rounded-lg ring-1 ring-[#11221B]/10"
                 />
                 <span className="text-base font-extrabold tracking-tight text-[#11221B]">
